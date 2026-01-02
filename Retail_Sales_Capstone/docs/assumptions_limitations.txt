@@ -1,0 +1,15 @@
+# Assumptions & Limitations
+
+## Assumptions
+- Missing store_id values in sales are treated as ONLINE sales
+- Profit is calculated at the order line level
+- Discounts are applied as a percentage of unit price
+- Returns are linked to orders, not individual product quantities
+
+## Limitations
+- Return rate does not account for partial returns
+- Customer demographics are limited to age, gender, and region
+- Operating costs are assumed static and not time-dependent
+- No promotional or seasonal data is available
+
+These assumptions were made to ensure consistent and interpretable analysis.
